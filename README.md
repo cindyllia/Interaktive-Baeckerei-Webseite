@@ -1,5 +1,7 @@
 # Interaktive Bäckerei-Webseite
 
+[Live Demo Here](https://cindyllia.github.io/Interaktive-Baeckerei-Webseite/)
+
 ## Funktionen
 * **Dynamische Produktliste:** Backwaren werden über JavaScript aus einem Daten-Array gerendert.
 * **Filter- & Suchfunktion:** Kunden können Produkte nach Kategorien (Brot, Kuchen, Plunder) filtern oder über ein Suchfeld finden.
