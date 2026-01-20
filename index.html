@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bäckerei</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="header">
+
+    <a href="#" class="logo">
+      <i class="fas fa-bread-slice"></i> Bäckerei
+    </a>
+
+    <nav class="navbar">
+      <a href="#home">Start</a>
+      <a href="#promotion">Angebot</a>
+      <a href="#product">Produkt</a>
+      <a href="#review">Rezension</a>
+    </nav>
+
+    <div class="icons">
+      <button class="fas fa-shopping-cart" id="cart-btn" aria-label="Warenkorb öffnen"></button>
+      <button class="fas fa-bars" id="menu-btn" aria-label="Menü öffnen"></button>
+    </div>
+
+  </header>
+
+  <div class="header-overlay"></div>
+
+  <div class="cart-items-container">
+    <button id="close-form" class="fas fa-times" aria-label="Warenkorb schließen"></button>
+    <h3 class="title">Dein Einkauf</h3>
+
+    <div id="cart-content">
+    </div>
+
+    <div class="total">
+      Total: <span id="total-price">0.00€</span>
+    </div>
+    <button class="btn" id="checkout-btn">Zur Kasse</button>
+  </div>
+
+  <section class="home" id="home">
+    <div class="home-bg" style="background: url(images/home-bg.jpg)">
+      <div class="content">
+        <h3>Mit Liebe gebacken, für dich gemacht</h3>
+        <a href="#product" class="btn">Jetzt bestellen</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="promotion" id="promotion">
+    <h1 class="heading"> <span>Angebote</span> der Woche</h1>
+
+    <div class="box-container">
+
+      <div class="box">
+        <div class="content">
+          <h3>Schokokuchen</h3>
+          <p>Unser Klassiker zum Sonderpreis – nur diese Woche!</p>
+          <button class="btn static-promo-btn" data-name="Schokokuchen" data-price="10.99€"
+            data-image="images/cart-5.png">in den Warenkorb legen</button>
+        </div>
+        <img src="images/cart-5.png" alt="Schokoladenkuchen">
+      </div>
+
+      <div class="box">
+        <img src="images/cart-6.png" alt="Nusskuchen">
+        <div class="content">
+          <h3>Nusskuchen</h3>
+          <p>Frisch geröstete Nüsse treffen auf fluffigen Teig.</p>
+          <button class="btn static-promo-btn" data-name="Nusskuchen" data-price="10.50€"
+            data-image="images/cart-6.png">in den Warenkorb legen</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="product" id="product">
+    <h1 class="heading">Unsere <span>Produkte</span></h1>
+
+    <div class="search-container">
+      <input type="text" id="search-input" placeholder="Nach Produkten suchen..." aria-label="Produktsuche">
+      <i class="fas fa-search"></i>
+    </div>
+
+    <div class="filter-buttons">
+      <button class="btn active" data-filter="all">Alle</button>
+      <button class="btn" data-filter="Brot">Brot</button>
+      <button class="btn" data-filter="Kuchen">Kuchen</button>
+      <button class="btn" data-filter="Plunder">Plunder</button>
+    </div>
+
+    <div class="box-container" id="product-container">
+    </div>
+    <div id="load-more-container">
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <h1 class="heading">Kunden<span>rezensionen</span></h1>
+
+    <div class="swiper review-slider">
+      <div class="swiper-wrapper" id="reviews-container">
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <div class="review-form-container">
+      <h1 class="heading"> <span>Rezension</span> schreiben</h1>
+      <form id="add-review-form">
+        <input type="text" id="rev-name" placeholder="Dein Name" required aria-label="Dein Name">
+
+        <select id="rev-rating" aria-label="Bewertung auswählen">
+          <option value="5">5 Sterne ⭐⭐⭐⭐⭐</option>
+          <option value="4">4 Sterne ⭐⭐⭐⭐</option>
+          <option value="3">3 Sterne ⭐⭐⭐</option>
+          <option value="2">2 Sterne ⭐⭐</option>
+          <option value="1">1 Stern ⭐</option>
+        </select>
+
+        <textarea id="rev-text" placeholder="Deine Nachricht an uns..." required
+          aria-label="Deine Nachricht"></textarea>
+        <button type="submit" class="btn">Rezension abschicken</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="box-container">
+
+      <div class="box">
+        <h3>Addresse</h3>
+        <p>Bäckerstraße 12 <br> 12345 Berlin</p>
+        <div class="share">
+          <a href="#" class="fab fa-facebook-f" aria-label="Facebook"></a>
+          <a href="#" class="fab fa-twitter" aria-label="Twitter"></a>
+          <a href="#" class="fab fa-instagram" aria-label="Instagram"></a>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Kontakt</h3>
+        <a href="mailto:bakery@gmail.com" class="link">bakery@gmail.com</a>
+        <p>+49 123 456 789</p>
+      </div>
+
+      <div class="box">
+        <h3>Öffnungszeiten</h3>
+        <p>Mo - Fr: 9:00 - 18:00 <br> Sa: 8:00 - 14:00 </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
