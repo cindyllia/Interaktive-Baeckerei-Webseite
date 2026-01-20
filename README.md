@@ -1,7 +1,5 @@
 # Interaktive Bäckerei-Webseite
 
-Dies ist mein erstes größeres Web-Projekt, das ich im Rahmen meiner Vorbereitung auf eine Ausbildung zum Fachinformatiker für Anwendungsentwicklung erstellt habe.
-
 ## Funktionen
 * **Dynamische Produktliste:** Backwaren werden über JavaScript aus einem Daten-Array gerendert.
 * **Filter- & Suchfunktion:** Kunden können Produkte nach Kategorien (Brot, Kuchen, Plunder) filtern oder über ein Suchfeld finden.
@@ -23,4 +21,4 @@ Während der Entwicklung habe ich gelernt, wie man:
 4. Fehler effizient **debuggt** (z.B. Datentyp-Konvertierungen bei Preisen).
 
 ---
-*Erstellt von [Dein Name] - Januar 2026*
+*Erstellt von Cindy Aprillia Tjiawi - Januar 2026*
